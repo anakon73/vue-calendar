@@ -18,8 +18,6 @@ const store = useEventsStore()
 
 const error = ref<string>('')
 
-const side = ref<'top' | 'bottom'>('bottom')
-
 const isEdit = computed(() => {
   if (!activeEvent.value)
     return false
